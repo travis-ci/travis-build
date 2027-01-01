@@ -44,8 +44,8 @@ module Travis
             'http://archive.ubuntu.com/ubuntu/'
           )
         },
-        # safe list and alias list are env variables set at the deployment level, pointing to a lists kept in github repository;
-        # whenever adding a new distribution and relevant new env variable, configure nnew env var to point to that list
+        # safe list and alias list are env variables set at the deployment level, pointing to lists kept in github repository;
+        # whenever adding a new distribution and relevant new env variable, configure new env var to point to that list
         # lists are in form of json file with specified structure
         apt_package_safelist: {
           precise: ENV.fetch('TRAVIS_BUILD_APT_PACKAGE_SAFELIST_PRECISE', ''),
